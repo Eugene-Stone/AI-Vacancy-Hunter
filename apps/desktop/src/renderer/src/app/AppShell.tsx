@@ -7,6 +7,7 @@ import { isPersonalEdition } from '@shared/edition';
 import logoUrl from '@/assets/logo.png';
 import { ToastHost } from '@/components/ToastHost';
 import { FeedbackLink } from '@/components/FeedbackLink';
+import { TelegramLink } from '@/components/TelegramLink';
 import { GlobalScanIndicator } from '@/components/ScanProgress';
 import type { ScanStatus } from '@shared/contracts';
 import { hasDonationDetails } from '@/config/donation';
@@ -163,6 +164,7 @@ export function AppShell(): ReactElement {
         </nav>
 
         <div className="sidebar__footer">
+          <TelegramLink />
           <FeedbackLink />
           <button
             type="button"

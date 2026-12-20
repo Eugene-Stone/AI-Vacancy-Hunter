@@ -24,6 +24,8 @@ export const uk = {
   'shell.autoApplyOffHint': 'Відгуки надсилаються лише після явного ввімкнення',
   'shell.feedback': 'Відгук і підтримка',
   'shell.feedbackHint': 'Відкрити форму відгуку та підтримки у браузері',
+  'shell.telegram': 'Telegram-канал',
+  'shell.telegramHint': 'Відкрити Telegram-канал з IT-вакансіями у браузері',
   'theme.label': 'Тема',
   'theme.system': 'Як у системі',
   'theme.light': 'Світла',

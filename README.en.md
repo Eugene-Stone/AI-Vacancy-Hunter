@@ -15,6 +15,7 @@ against your profile with AI, and helps you prepare a tailored application.
 
 **[Download the latest release](https://github.com/Eugene-Stone/AI-Vacancy-Hunter/releases/latest)** ·
 [Website](https://ai-vacancy-hunter.vercel.app/) ·
+[Telegram channel](https://t.me/avh_jobs) ·
 [Demo (MP4)](docs/media/demo.mp4) ·
 <a href="https://youtu.be/xMRw75-QXEI" target="_blank" rel="noopener noreferrer">Video on YouTube</a>
 
@@ -47,6 +48,12 @@ Instead of dozens of tabs, spreadsheets and repetitive actions:
 - **Local-first**: your profile, CV, letters and API keys never leave your computer.
 - **Ukrainian, Russian and English UI**: Ukrainian is default, the language can be changed
   in settings.
+
+## Telegram channel
+
+Fresh IT vacancies from Ukraine and remote are also published in the
+[@avh_jobs Telegram channel](https://t.me/avh_jobs). You can open it with the
+**"Telegram channel"** button at the bottom of the app sidebar.
 
 ## How it works
 

@@ -26,6 +26,8 @@ export const ru = {
   'shell.autoApplyOffHint': 'Отклики отправляются только после явного включения',
   'shell.feedback': 'Отзыв и поддержка',
   'shell.feedbackHint': 'Открыть форму отзыва и поддержки в браузере',
+  'shell.telegram': 'Telegram-канал',
+  'shell.telegramHint': 'Открыть Telegram-канал с IT-вакансиями в браузере',
   'theme.label': 'Тема',
   'theme.system': 'Как в системе',
   'theme.light': 'Светлая',

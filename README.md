@@ -15,6 +15,7 @@
 
 **[Завантажити останню версію](https://github.com/Eugene-Stone/AI-Vacancy-Hunter/releases/latest)** ·
 [Сайт проєкту](https://ai-vacancy-hunter.vercel.app/) ·
+[Telegram-канал](https://t.me/avh_jobs) ·
 [Демо (MP4)](docs/media/demo.mp4) ·
 <a href="https://youtu.be/xMRw75-QXEI" target="_blank" rel="noopener noreferrer">Відео на YouTube</a>
 
@@ -46,6 +47,12 @@
 - **Локальність**: профіль, CV, листи й ключі не залишають ваш комп'ютер.
 - **Українська, російська та англійська мови інтерфейсу**: українська ввімкнена за
   замовчуванням, мову можна змінити в налаштуваннях.
+
+## Telegram-канал
+
+Свіжі IT-вакансії з України та remote також публікуються в
+[Telegram-каналі @avh_jobs](https://t.me/avh_jobs). Відкрити його можна кнопкою
+**«Telegram-канал»** у нижній частині бокової панелі застосунку.
 
 ## Як це працює
 

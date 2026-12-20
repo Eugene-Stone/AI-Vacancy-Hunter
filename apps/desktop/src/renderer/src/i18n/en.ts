@@ -24,6 +24,8 @@ export const en = {
   'shell.autoApplyOffHint': 'Applications are only sent after explicit activation',
   'shell.feedback': 'Feedback & support',
   'shell.feedbackHint': 'Open the feedback and support form in your browser',
+  'shell.telegram': 'Telegram channel',
+  'shell.telegramHint': 'Open the Telegram channel with IT vacancies in your browser',
   'theme.label': 'Theme',
   'theme.system': 'System',
   'theme.light': 'Light',
