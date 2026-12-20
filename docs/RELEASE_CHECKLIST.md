@@ -57,7 +57,7 @@
 - [ ] В GitHub Release загружены только Production-артефакты (macOS x64/arm64 и Windows).
 - [ ] Проверены контрольные суммы/размеры артефактов.
 - [ ] В описании релиза есть блок «Поділіться враженнями» со ссылками на GitHub,
-  Issues и опрос первых пользователей (`feedback.yml`).
+  Issues и форму отзыва и поддержки (Google Forms).
 - [ ] Лендинг `../AI-Vacancy-Hunter-Site`: обновлены `RELEASE_VERSION` в
   `src/app/components/sections/DownloadSection.tsx` (прямые ссылки на ассеты нового
   релиза) и `softwareVersion` в `src/app/structured-data.json`; проверены ссылки

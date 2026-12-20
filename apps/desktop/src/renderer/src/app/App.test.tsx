@@ -111,6 +111,7 @@ function installApi(): void {
       app: {
         getInfo: vi.fn(() => ok(appInfo)),
         openDataDir: vi.fn(() => ok({ opened: true })),
+        openExternal: vi.fn(() => ok({ opened: true })),
       },
       db: { getHealth: vi.fn(() => ok(dbHealth)) },
       dashboard: { getSummary: vi.fn(() => ok(summary)) },
@@ -402,6 +403,12 @@ describe('application shell', () => {
 
     expect(screen.queryByRole('link', { name: 'Поддержать' })).not.toBeInTheDocument();
     expect(screen.queryByText('Поддержать AI Vacancy Hunter')).not.toBeInTheDocument();
+  });
+
+  it('hides the feedback link when AVH_FEEDBACK_URL is not configured', () => {
+    render(<App />);
+
+    expect(screen.queryByRole('button', { name: 'Відгук і підтримка' })).not.toBeInTheDocument();
   });
 
   it('shows an honest empty state when no vacancies were collected', async () => {

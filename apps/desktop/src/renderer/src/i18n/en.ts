@@ -22,6 +22,8 @@ export const en = {
   'shell.scanStop': 'Stop scan',
   'shell.autoApplyOff': 'Auto-apply disabled',
   'shell.autoApplyOffHint': 'Applications are only sent after explicit activation',
+  'shell.feedback': 'Feedback & support',
+  'shell.feedbackHint': 'Open the feedback and support form in your browser',
   'theme.label': 'Theme',
   'theme.system': 'System',
   'theme.light': 'Light',

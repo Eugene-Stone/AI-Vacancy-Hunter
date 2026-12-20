@@ -6,6 +6,7 @@ import { t } from '@/i18n';
 import { isPersonalEdition } from '@shared/edition';
 import logoUrl from '@/assets/logo.png';
 import { ToastHost } from '@/components/ToastHost';
+import { FeedbackLink } from '@/components/FeedbackLink';
 import { GlobalScanIndicator } from '@/components/ScanProgress';
 import type { ScanStatus } from '@shared/contracts';
 import { hasDonationDetails } from '@/config/donation';
@@ -162,6 +163,7 @@ export function AppShell(): ReactElement {
         </nav>
 
         <div className="sidebar__footer">
+          <FeedbackLink />
           <button
             type="button"
             className="theme-toggle"

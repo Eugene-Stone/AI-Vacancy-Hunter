@@ -22,6 +22,8 @@ export const uk = {
   'shell.scanStop': 'Зупинити сканування',
   'shell.autoApplyOff': 'Автоматичні відгуки вимкнено',
   'shell.autoApplyOffHint': 'Відгуки надсилаються лише після явного ввімкнення',
+  'shell.feedback': 'Відгук і підтримка',
+  'shell.feedbackHint': 'Відкрити форму відгуку та підтримки у браузері',
   'theme.label': 'Тема',
   'theme.system': 'Як у системі',
   'theme.light': 'Світла',

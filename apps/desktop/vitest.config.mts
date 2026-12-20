@@ -6,6 +6,7 @@ export default defineConfig({
   plugins: [react()],
   define: {
     __APP_EDITION__: JSON.stringify(process.env.AVH_EDITION ?? 'personal'),
+    __FEEDBACK_URL__: JSON.stringify(process.env.AVH_FEEDBACK_URL ?? ''),
   },
   resolve: {
     alias: {

@@ -85,8 +85,8 @@ the app.
 [![GitHub stars](https://img.shields.io/github/stars/Eugene-Stone/AI-Vacancy-Hunter?style=social)](https://github.com/Eugene-Stone/AI-Vacancy-Hunter)
 
 Ideas and bug reports are welcome in [Issues](https://github.com/Eugene-Stone/AI-Vacancy-Hunter/issues)
-and [Discussions](https://github.com/Eugene-Stone/AI-Vacancy-Hunter/discussions). First-time
-users can take a short survey in [Feedback & survey](https://github.com/Eugene-Stone/AI-Vacancy-Hunter/issues/new?template=feedback.yml).
+and [Discussions](https://github.com/Eugene-Stone/AI-Vacancy-Hunter/discussions). Leave feedback,
+questions, or suggestions in the [feedback and support form](https://forms.gle/Y513QSK2ZcUuzR9n7).
 Contribution guidelines are in [CONTRIBUTING.md](CONTRIBUTING.md), release history is in [CHANGELOG.md](CHANGELOG.md).
 
 ## For developers

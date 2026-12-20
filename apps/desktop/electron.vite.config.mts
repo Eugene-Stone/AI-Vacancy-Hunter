@@ -49,13 +49,17 @@ function readLocalEnv(): Record<string, string> {
 
 const LOCAL_ENV = readLocalEnv();
 
-// Реквизиты доната подставляются только в renderer и только на этапе сборки.
+// Реквизиты доната и ссылка на форму отзыва подставляются только в renderer
+// и только на этапе сборки.
 const DONATION_DEFINE = {
   __DONATION_URL__: JSON.stringify(
     process.env.AVH_DONATION_URL ?? LOCAL_ENV['AVH_DONATION_URL'] ?? '',
   ),
   __DONATION_CARD__: JSON.stringify(
     process.env.AVH_DONATION_CARD ?? LOCAL_ENV['AVH_DONATION_CARD'] ?? '',
+  ),
+  __FEEDBACK_URL__: JSON.stringify(
+    process.env.AVH_FEEDBACK_URL ?? LOCAL_ENV['AVH_FEEDBACK_URL'] ?? '',
   ),
 };
 

@@ -107,6 +107,10 @@ pnpm build:production && pnpm check:production
 - `AVH_DONATION_URL`, `AVH_DONATION_CARD` — реквізити донатів лише через build-time
   або gitignored `.env.local`; у репозиторії значень немає, без них блок підтримки
   прихований.
+- `AVH_FEEDBACK_URL` — публічне посилання на Google-форму відгуку й підтримки
+  (build-time або gitignored `.env.local`); вшивається в renderer під час збірки,
+  без нього кнопка «Відгук і підтримка» в сайдбарі прихована. Зміна посилання
+  вимагає перезбірки/нового релізу застосунку.
 - `AVH_SMOKE_TEST`, `AVH_BROWSER_SMOKE`, `AVH_AVAILABILITY_SMOKE`, `AVH_SCAN_SMOKE` — smoke.
 - `AVH_APP_BINARY` — шлях до бінарника застосунку для демо-скриптів.
 

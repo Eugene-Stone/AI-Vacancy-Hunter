@@ -24,6 +24,8 @@ export const ru = {
   'shell.scanStop': 'Остановить сканирование',
   'shell.autoApplyOff': 'Автоотклики выключены',
   'shell.autoApplyOffHint': 'Отклики отправляются только после явного включения',
+  'shell.feedback': 'Отзыв и поддержка',
+  'shell.feedbackHint': 'Открыть форму отзыва и поддержки в браузере',
   'theme.label': 'Тема',
   'theme.system': 'Как в системе',
   'theme.light': 'Светлая',

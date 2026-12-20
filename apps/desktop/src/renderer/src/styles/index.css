@@ -226,9 +226,17 @@ button {
 }
 
 .sidebar__footer {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
   margin-top: auto;
   border-top: 1px solid var(--border);
   padding-top: 12px;
+}
+
+.sidebar__feedback {
+  color: var(--accent);
+  font-weight: 600;
 }
 
 .theme-toggle {

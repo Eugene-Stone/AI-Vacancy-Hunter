@@ -75,7 +75,7 @@ gh release create v<version> \
 ```
 
 В описании релиза обязательно оставляйте в конце блок «Поділіться враженнями» с
-ссылками на GitHub, Issues и [опрос первых пользователей](https://github.com/Eugene-Stone/AI-Vacancy-Hunter/issues/new?template=feedback.yml)
+ссылками на GitHub, Issues и [форму отзыва и поддержки](https://forms.gle/Y513QSK2ZcUuzR9n7)
 (образец — в `docs/RELEASE_NOTES_0.1.3.md`).
 
 Загружать **только** Production-артефакты. Personal Edition в GitHub Releases не

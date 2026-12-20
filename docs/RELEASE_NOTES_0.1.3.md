@@ -45,4 +45,4 @@ AI Vacancy Hunter отримав оновлення 0.1.3. Це безкошто
 
 Сподобався проєкт? Поставте ⭐ [зірочку на GitHub](https://github.com/Eugene-Stone/AI-Vacancy-Hunter) — це допомагає іншим знайти застосунок.
 
-Не вдалося встановити, щось зламалося або є ідея? Напишіть у [GitHub Issues](https://github.com/Eugene-Stone/AI-Vacancy-Hunter/issues) або пройдіть [коротке опитування перших користувачів](https://github.com/Eugene-Stone/AI-Vacancy-Hunter/issues/new?template=feedback.yml).
+Не вдалося встановити, щось зламалося або є ідея? Напишіть у [GitHub Issues](https://github.com/Eugene-Stone/AI-Vacancy-Hunter/issues) або залиште відгук, запитання чи пропозицію у [формі відгуку та підтримки](https://forms.gle/Y513QSK2ZcUuzR9n7).
