@@ -2,6 +2,7 @@ import { useState } from 'react';
 import type { ReactElement } from 'react';
 import { PageHeader } from '@/components/PageHeader';
 import { DONATION_CARD, DONATION_URL } from '@/config/donation';
+import { TELEGRAM_CHANNEL_URL } from '@/config/telegram';
 import { t } from '@/i18n';
 import { errorMessage, unwrap } from '@/lib/ipc';
 
@@ -37,6 +38,16 @@ export function SupportPage(): ReactElement {
     setError('');
     try {
       const result = await unwrap(window.api.app.openExternal(DONATION_URL));
+      if (!result.opened) setError(result.message ?? t('common.error'));
+    } catch (caught) {
+      setError(errorMessage(caught));
+    }
+  };
+
+  const openTelegram = async (): Promise<void> => {
+    setError('');
+    try {
+      const result = await unwrap(window.api.app.openExternal(TELEGRAM_CHANNEL_URL));
       if (!result.opened) setError(result.message ?? t('common.error'));
     } catch (caught) {
       setError(errorMessage(caught));
@@ -98,6 +109,20 @@ export function SupportPage(): ReactElement {
               <p className="muted-small">{t('support.cardHint')}</p>
             </div>
           ) : null}
+        </div>
+
+        <div className="support-card__telegram">
+          <div className="support-card__telegram-body">
+            <h3 className="support-card__box-title">{t('support.telegramTitle')}</h3>
+            <p className="muted-small">{t('support.telegramHint')}</p>
+          </div>
+          <button
+            type="button"
+            className="button button--small support-card__telegram-button"
+            onClick={() => void openTelegram()}
+          >
+            {t('support.telegramButton')}
+          </button>
         </div>
 
         {error ? <div className="status-line status-line--error">{error}</div> : null}

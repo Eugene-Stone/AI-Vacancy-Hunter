@@ -53,7 +53,8 @@ Instead of dozens of tabs, spreadsheets and repetitive actions:
 
 Fresh IT vacancies from Ukraine and remote are also published in the
 [@avh_jobs Telegram channel](https://t.me/avh_jobs). You can open it with the
-**"Telegram channel"** button at the bottom of the app sidebar.
+**"Telegram channel"** button at the bottom of the app sidebar or in the **Support**
+section.
 
 ## How it works
 

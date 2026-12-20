@@ -811,6 +811,10 @@ export const en = {
   'support.cardCopied': 'Copied',
   'support.pending': 'Link coming soon',
   'support.linkPending': 'Donation link has not been added yet.',
+  'support.telegramTitle': 'Telegram channel with vacancies',
+  'support.telegramHint':
+    'Fresh IT vacancies from Ukraine and remote are published in the @avh_jobs channel.',
+  'support.telegramButton': 'Open Telegram channel',
   'notfound.title': 'Page not found',
   'notfound.text': 'This section does not exist.',
   'notfound.back': 'Back to Overview',
