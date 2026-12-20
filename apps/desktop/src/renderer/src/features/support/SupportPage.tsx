@@ -111,19 +111,20 @@ export function SupportPage(): ReactElement {
           ) : null}
         </div>
 
-        <div className="support-card__telegram">
-          <div className="support-card__telegram-body">
-            <h3 className="support-card__box-title">{t('support.telegramTitle')}</h3>
-            <p className="muted-small">{t('support.telegramHint')}</p>
-          </div>
-          <button
-            type="button"
-            className="button button--small support-card__telegram-button"
-            onClick={() => void openTelegram()}
-          >
+        <button
+          type="button"
+          className="support-card__telegram"
+          onClick={() => void openTelegram()}
+          title={t('support.telegramButton')}
+        >
+          <span className="support-card__telegram-body">
+            <span className="support-card__telegram-title">{t('support.telegramTitle')}</span>
+            <span className="support-card__telegram-hint">{t('support.telegramHint')}</span>
+          </span>
+          <span className="button button--small support-card__telegram-button" aria-hidden="true">
             {t('support.telegramButton')}
-          </button>
-        </div>
+          </span>
+        </button>
 
         {error ? <div className="status-line status-line--error">{error}</div> : null}
       </section>

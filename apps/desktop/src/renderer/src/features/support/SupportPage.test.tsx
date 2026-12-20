@@ -22,7 +22,7 @@ describe('SupportPage', () => {
     render(<SupportPage />);
 
     expect(screen.getByText(/@avh_jobs/)).toBeInTheDocument();
-    fireEvent.click(screen.getByRole('button', { name: 'Відкрити Telegram-канал' }));
+    fireEvent.click(screen.getByText(/@avh_jobs/));
 
     await waitFor(() => {
       expect(openExternal).toHaveBeenCalledWith(TELEGRAM_CHANNEL_URL);

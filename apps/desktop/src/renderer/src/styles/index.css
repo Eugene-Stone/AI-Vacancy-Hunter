@@ -2252,23 +2252,48 @@ select.input {
   border: 1px solid var(--border);
   border-radius: var(--radius);
   background: var(--panel);
+  color: inherit;
+  font: inherit;
   text-align: left;
+  cursor: pointer;
+  transition:
+    border-color 0.15s ease,
+    background 0.15s ease;
+}
+
+.support-card__telegram:hover,
+.support-card__telegram:focus-visible {
+  border-color: var(--accent);
+  background: var(--surface-hover, var(--bg));
+}
+
+.support-card__telegram:hover .support-card__telegram-button,
+.support-card__telegram:focus-visible .support-card__telegram-button {
+  border-color: var(--accent);
+  color: var(--accent);
 }
 
 .support-card__telegram-body {
+  display: block;
   min-width: 0;
 }
 
-.support-card__telegram-body .support-card__box-title {
+.support-card__telegram-title {
+  display: block;
   margin-bottom: 4px;
+  font-size: 16px;
+  font-weight: 650;
 }
 
-.support-card__telegram-body p {
-  margin: 0;
+.support-card__telegram-hint {
+  display: block;
+  color: var(--muted);
+  font-size: 12.5px;
 }
 
 .support-card__telegram-button {
   flex: 0 0 auto;
+  pointer-events: none;
 }
 
 @media (max-width: 600px) {
