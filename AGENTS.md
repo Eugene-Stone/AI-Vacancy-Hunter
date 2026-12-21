@@ -210,16 +210,16 @@ pnpm build:production && pnpm check:production
   метаданих; повні відео й конфіги наразі для `01–05` у
   `projects/short-01/`…`projects/short-05/`), `README.md`, `TEMPLATE.md`,
   `build_nonpromo.py`. Прев'ю non-promo не генеруються (ні в `projects/`, ні
-  `result/shorts-nonpromo/*-preview.png`).
+  `_result/shorts-nonpromo/*-preview.png`).
 - `assets/` — спільні асети Shorts; `voice/shorts-voice/output/{promo,nonpromo}/` —
-  озвучка; `result/{shorts,shorts-nonpromo,long-video}/` — готові відео.
+  озвучка; `_result/{shorts,shorts-nonpromo,long-video}/` — готові відео (`result/` перейменовано на `_result/`).
 - Довгі відео — `long-video/<проєкт>/`: зараз `video-1/` (основне відео для YouTube,
   озвучка ElevenLabs — архів) і `google-api/` (нове відео про безкоштовний API-ключ
   Google, сценарий і розкадровка готові, чекає запис Google AI Studio). У кожного
   проєкту свої `scripts/` (`script-UA.md`, `script-UA-pauses.md`, `metadata.md`),
   `recording/` (сирі записи; у `google-api/recording/` не комітяться),
   `voice/`, `youtube/`; у `video-1/` ще `sources/` (картки, музика, скрипти монтажу).
-  Готові відео — `result/long-video/`: `<назва>.mp4` (готовий варіант: голос +
+  Готові відео — `_result/long-video/`: `<назва>.mp4` (готовий варіант: голос +
   музика), `<назва>-silent.mp4` (лише відеоряд, без звуку), `<назва>-music.mp4`
   (лише фонова музика, без озвучки). Приставку `-voiced` не використовуємо.
   Аудіо довгих відео зберігаємо лише в одному форматі — WAV (`audio-N.wav` за
