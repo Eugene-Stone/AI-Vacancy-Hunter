@@ -209,7 +209,8 @@ pnpm build:production && pnpm check:production
   `configs/`, `scripts/` (`scripts-UA.md` і `metadata.md` — 100 сценаріїв і
   метаданих; повні відео й конфіги наразі для `01–05` у
   `projects/short-01/`…`projects/short-05/`), `README.md`, `TEMPLATE.md`,
-  `build_nonpromo.py`.
+  `build_nonpromo.py`. Прев'ю non-promo не генеруються (ні в `projects/`, ні
+  `result/shorts-nonpromo/*-preview.png`).
 - `assets/` — спільні асети Shorts; `voice/shorts-voice/output/{promo,nonpromo}/` —
   озвучка; `result/{shorts,shorts-nonpromo,long-video}/` — готові відео.
 - Довгі відео — `long-video/<проєкт>/`: зараз `video-1/` (основне відео для YouTube,
