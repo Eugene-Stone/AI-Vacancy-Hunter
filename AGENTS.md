@@ -204,13 +204,15 @@ pnpm build:production && pnpm check:production
 - `shorts/` — промо-Short: `configs/`, `scripts/` (`scripts-UA.md`, `metadata.md`), `tools/`,
   `projects/short-01/`…`projects/short-30/` (`sub-NN.png`, `short-NN-approved.mp4`).
   Шаблон без вступного інтро (голос і відео з 0:00) і без нижньої кнопки
-  «Безкоштовно • macOS і Windows» на фоні.
+  «Безкоштовно • macOS і Windows» на фоні. Актуальна копія метаданих лежить у
+  `_result/shorts/_metadata.md` і оновлюється під час збірки.
 - `shorts-nonpromo/` — non-promo Shorts з такою самою верхньою структурою:
   `configs/`, `scripts/` (`scripts-UA.md` і `metadata.md` — 100 сценаріїв і
   метаданих; повні відео й конфіги наразі для `01–05` у
   `projects/short-01/`…`projects/short-05/`), `README.md`, `TEMPLATE.md`,
   `build_nonpromo.py`. Прев'ю non-promo не генеруються (ні в `projects/`, ні
-  `_result/shorts-nonpromo/*-preview.png`).
+  `_result/shorts-nonpromo/*-preview.png`). Актуальна копія метаданих лежить у
+  `_result/shorts-nonpromo/_metadata.md` і оновлюється під час збірки.
 - `assets/` — спільні асети Shorts; `voice/shorts-voice/output/{promo,nonpromo}/` —
   озвучка; `_result/{shorts,shorts-nonpromo,long-video}/` — готові відео (`result/` перейменовано на `_result/`).
 - Довгі відео — `long-video/<проєкт>/`: зараз `video-1/` (основне відео для YouTube,
