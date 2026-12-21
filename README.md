@@ -14,7 +14,7 @@
 і допомагає підготувати відгук.
 
 **[Завантажити останню версію](https://github.com/Eugene-Stone/AI-Vacancy-Hunter/releases/latest)** ·
-[Сайт проєкту](https://ai-vacancy-hunter.vercel.app/) ·
+[Сайт проєкту](https://aivacancyhunter.com/) ·
 [Telegram-канал](https://t.me/avh_jobs) ·
 [Демо (MP4)](docs/media/demo.mp4) ·
 <a href="https://youtu.be/xMRw75-QXEI" target="_blank" rel="noopener noreferrer">Відео на YouTube</a>

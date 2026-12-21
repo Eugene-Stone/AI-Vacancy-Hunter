@@ -52,7 +52,7 @@ const outroHtml = `<!doctype html><html lang="uk"><head><meta charset="utf-8" />
   <h1 style="font-size:56px;margin-top:26px">AI Vacancy Hunter</h1>
   <div class="sub" style="font-size:25px">Збір вакансій · AI-оцінка · Листи під вакансію</div>
   <div class="pill">Безкоштовно · macOS і Windows · MIT</div>
-  <div class="links"><strong>ai-vacancy-hunter.vercel.app</strong><br />github.com/Eugene-Stone/AI-Vacancy-Hunter</div>
+  <div class="links"><strong>aivacancyhunter.com</strong><br />github.com/Eugene-Stone/AI-Vacancy-Hunter</div>
 </div></body></html>`;
 
 renderHtmlToPng({ html: introHtml, out: join(outDir, 'intro.png'), width: 1280, height: 800 });

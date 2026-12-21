@@ -18,7 +18,7 @@
 - **AI Vacancy Hunter** — безкоштовний локальний десктопний застосунок для пошуку роботи
   (Україна): збір вакансій з Djinni, DOU, Robota.ua, Work.ua, AI-оцінка, супровідні листи.
 - GitHub: `https://github.com/Eugene-Stone/AI-Vacancy-Hunter` (публічний, MIT).
-- Сайт: `https://ai-vacancy-hunter.vercel.app/` (окремий репозиторій, див. нижче).
+- Сайт: `https://aivacancyhunter.com/` (окремий репозиторій, див. нижче).
 - Монорепозиторій pnpm 12 + Node 22.15–24:
   - `apps/desktop` — Electron 43 + React 19 + TypeScript (main / preload / renderer);
   - `packages/domain` — типи, zod-схеми, правила, статуси;

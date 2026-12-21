@@ -14,7 +14,7 @@ vacancies from several Ukrainian job boards, removes duplicates, scores each vac
 against your profile with AI, and helps you prepare a tailored application.
 
 **[Download the latest release](https://github.com/Eugene-Stone/AI-Vacancy-Hunter/releases/latest)** ·
-[Website](https://ai-vacancy-hunter.vercel.app/) ·
+[Website](https://aivacancyhunter.com/) ·
 [Telegram channel](https://t.me/avh_jobs) ·
 [Demo (MP4)](docs/media/demo.mp4) ·
 <a href="https://youtu.be/xMRw75-QXEI" target="_blank" rel="noopener noreferrer">Video on YouTube</a>
