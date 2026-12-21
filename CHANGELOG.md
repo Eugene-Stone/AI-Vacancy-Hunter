@@ -3,7 +3,7 @@
 Формат натхненний [Keep a Changelog](https://keepachangelog.com/uk/1.1.0/),
 версії відповідають [Semantic Versioning](https://semver.org/lang/uk/).
 
-## [Unreleased]
+## [0.1.4] — 2026-12-21
 
 ### Додано
 
@@ -26,6 +26,11 @@
 - У сайдбарі застосунку (внизу ліворуч) додано кнопку «Відгук і підтримка», яка
   відкриває Google-форму у браузері; посилання задається build-time змінною
   `AVH_FEEDBACK_URL` (`.env.local`).
+- Приховано пункт «Універсальний» у виборі адаптера джерела: у селекті залишені лише
+  налаштовані платформи (Djinni, DOU, Robota.ua, Work.ua).
+- Знято обмеження ширини основного контенту сторінок («page-stack»): тепер він
+  розтягується на всю доступну ширину робочої області вікна, без порожньої смуги
+  праворуч.
 
 ## [0.1.3] — 2026-12-16
 
@@ -65,9 +70,6 @@
 
 ### Змінено
 
-- Знято обмеження ширини основного контенту сторінок («page-stack»): тепер він
-  розтягується на всю доступну ширину робочої області вікна, без порожньої смуги
-  праворуч.
 - Оновлено логотип проєкту на новий синій варіант: логотип у сайдбарі застосунку,
   іконка застосунку (`resources/icon.png`) та social preview для GitHub.
 - Повністю перегенеровано демо-матеріали на актуальній Production-збірці та вигаданих
@@ -334,3 +336,4 @@
 [0.1.1]: https://github.com/Eugene-Stone/AI-Vacancy-Hunter/releases/tag/v0.1.1
 [0.1.2]: https://github.com/Eugene-Stone/AI-Vacancy-Hunter/releases/tag/v0.1.2
 [0.1.3]: https://github.com/Eugene-Stone/AI-Vacancy-Hunter/releases/tag/v0.1.3
+[0.1.4]: https://github.com/Eugene-Stone/AI-Vacancy-Hunter/releases/tag/v0.1.4

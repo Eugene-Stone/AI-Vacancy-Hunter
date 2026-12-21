@@ -24,13 +24,14 @@ const ADAPTER_LABEL_KEYS: Record<AdapterKey, MessageKey> = {
   generic: 'sources.adapter.generic',
 };
 
+// TODO(cleanup): адаптер 'generic' не настроен и скрыт из селекта; убрать его
+// из формы, подписей и i18n при чистке адаптеров.
 function getAdapters(): Array<{ value: AdapterKey; label: string }> {
   return [
     { value: 'djinni', label: t(ADAPTER_LABEL_KEYS.djinni) },
     { value: 'dou', label: t(ADAPTER_LABEL_KEYS.dou) },
     { value: 'workua', label: t(ADAPTER_LABEL_KEYS.workua) },
     { value: 'robota', label: t(ADAPTER_LABEL_KEYS.robota) },
-    { value: 'generic', label: t(ADAPTER_LABEL_KEYS.generic) },
   ];
 }
 
@@ -49,7 +50,7 @@ function emptyForm(): FormState {
   return {
     name: '',
     searchUrl: '',
-    adapterKey: 'generic',
+    adapterKey: 'djinni',
     scanIntervalMinutes: '120',
     notes: '',
   };
