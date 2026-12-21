@@ -3,6 +3,13 @@
 Формат натхненний [Keep a Changelog](https://keepachangelog.com/uk/1.1.0/),
 версії відповідають [Semantic Versioning](https://semver.org/lang/uk/).
 
+## [Unreleased]
+
+### Змінено
+
+- Оновлено логотип проєкту на якіснішу версію: іконка застосунку
+  (`resources/icon.png`), логотип у сайдбарі, логотип у README та social preview.
+
 ## [0.1.4] — 2026-12-21
 
 ### Додано
