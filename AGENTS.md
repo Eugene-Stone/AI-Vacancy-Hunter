@@ -218,7 +218,8 @@ pnpm build:production && pnpm check:production
   Google, сценарий і розкадровка готові, чекає запис Google AI Studio). У кожного
   проєкту свої `scripts/` (`script-UA.md`, `script-UA-pauses.md`, `metadata.md`),
   `recording/` (сирі записи; у `google-api/recording/` не комітяться),
-  `voice/`, `youtube/`; у `video-1/` ще `sources/` (картки, музика, скрипти монтажу).
+  `voice/`, `_upload-metadata/`; у `video-1/` ще `sources/` (картки, музика, скрипти монтажу)
+  і `youtube/` (прев'ю-матеріали).
   Готові відео — `_result/long-video/`: `<назва>.mp4` (готовий варіант: голос +
   музика), `<назва>-silent.mp4` (лише відеоряд, без звуку), `<назва>-music.mp4`
   (лише фонова музика, без озвучки). Приставку `-voiced` не використовуємо.
