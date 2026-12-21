@@ -212,7 +212,9 @@ pnpm build:production && pnpm check:production
   `projects/short-01/`…`projects/short-05/`), `README.md`, `TEMPLATE.md`,
   `build_nonpromo.py`. Прев'ю non-promo не генеруються (ні в `projects/`, ні
   `_result/shorts-nonpromo/*-preview.png`). Актуальна копія метаданих лежить у
-  `_result/shorts-nonpromo/_metadata.md` і оновлюється під час збірки.
+  `_result/shorts-nonpromo/_metadata.md` і оновлюється під час збірки. Верхня смуга
+  прогресу в non-promo анімована: активний сегмент заповнюється зліва направо за
+  тривалість картки (PNG-оверлеї в `ffmpeg`, без ШІ й токенів).
 - `assets/` — спільні асети Shorts; `voice/shorts-voice/output/{promo,nonpromo}/` —
   озвучка; `_result/{shorts,shorts-nonpromo,long-video}/` — готові відео (`result/` перейменовано на `_result/`).
 - Довгі відео — `long-video/<проєкт>/`: зараз `video-1/` (основне відео для YouTube,
