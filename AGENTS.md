@@ -204,7 +204,9 @@ pnpm build:production && pnpm check:production
 - `shorts/` — промо-Short: `configs/`, `scripts/` (`scripts-UA.md`, `metadata.md`), `tools/`,
   `projects/short-01/`…`projects/short-30/` (`sub-NN.png`, `short-NN-approved.mp4`).
   Шаблон без вступного інтро (голос і відео з 0:00) і без нижньої кнопки
-  «Безкоштовно • macOS і Windows» на фоні. Актуальна копія метаданих лежить у
+  «Безкоштовно • macOS і Windows» на фоні. **Загальне правило монтажу Shorts:**
+  перший кадр — уже картинка, без fade-in із порожнього фону (тоді автопрев'ю
+  при завантаженні акуратне). Актуальна копія метаданих лежить у
   `_result/shorts/_metadata.md` і оновлюється під час збірки.
 - `shorts-nonpromo/` — non-promo Shorts з такою самою верхньою структурою:
   `configs/`, `scripts/` (`scripts-UA.md` і `metadata.md` — 100 сценаріїв і
@@ -214,7 +216,8 @@ pnpm build:production && pnpm check:production
   `_result/shorts-nonpromo/*-preview.png`). Актуальна копія метаданих лежить у
   `_result/shorts-nonpromo/_metadata.md` і оновлюється під час збірки. Верхня смуга
   прогресу в non-promo анімована: активний сегмент заповнюється зліва направо за
-  тривалість картки (PNG-оверлеї в `ffmpeg`, без ШІ й токенів).
+  тривалість картки (PNG-оверлеї в `ffmpeg`, без ШІ й токенів). Перша картка
+  показується з першого кадру, без fade-in із фону.
 - `assets/` — спільні асети Shorts; `voice/shorts-voice/output/{promo,nonpromo}/` —
   озвучка; `_result/{shorts,shorts-nonpromo,long-video}/` — готові відео (`result/` перейменовано на `_result/`).
 - Довгі відео — `long-video/<проєкт>/`: зараз `video-1/` (основне відео для YouTube,
