@@ -218,6 +218,9 @@ pnpm build:production && pnpm check:production
   прогресу в non-promo анімована: активний сегмент заповнюється зліва направо за
   тривалість картки (PNG-оверлеї в `ffmpeg`, без ШІ й токенів). Перша картка
   показується з першого кадру, без fade-in із фону.
+  Фонова музика Shorts — 5 треків у `assets/` (`background-music.mp3` — еталонний,
+  `-2.mp3`…`-5.mp3` генерує `generate_background_music.py`); обидва збірники беруть
+  трек по колу за номером ролика через `music_tracks.py`.
 - `assets/` — спільні асети Shorts; `voice/shorts-voice/output/{promo,nonpromo}/` —
   озвучка; `_result/{shorts,shorts-nonpromo,long-video}/` — готові відео (`result/` перейменовано на `_result/`).
 - Довгі відео — `long-video/<проєкт>/`: зараз `video-1/` (основне відео для YouTube,
