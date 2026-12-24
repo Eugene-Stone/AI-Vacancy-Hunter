@@ -237,6 +237,11 @@ pnpm build:production && pnpm check:production
   (лише фонова музика, без озвучки). Приставку `-voiced` не використовуємо.
   Аудіо довгих відео зберігаємо лише в одному форматі — WAV (`audio-N.wav` за
   розділами й `voiceover.wav` цілком); дублюючі MP3 не створюємо.
+  Версії для повторної викладки на інший канал: `_result/long-video/video-1-v2.mp4`
+  й `google-api-v2.mp4` (інтро 1 с, музика — треки 2 і 4 з `assets/`, нові
+  метадані й обкладинки в `_upload-metadata-v2/`); оригінальні файли й
+  `_upload-metadata/` не перезаписуються. Перескладання: `video-1/sources/build_video.py`,
+  `google-api/build_video.py`, обкладинки — `long-video/generate_v2_thumbnails.py`.
 - `shorts/configs/*.json` посилаються на записи `long-video/video-1/recording/...`;
   старого `sources/recording/` і `sources/` більше немає.
 - Озвучка довгих відео — за тими самими правилами, що й Shorts: Supertonic 3 (F2,
