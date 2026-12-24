@@ -209,10 +209,12 @@ pnpm build:production && pnpm check:production
   при завантаженні акуратне). Актуальна копія метаданих лежить у
   `_result/shorts/_metadata.md` і оновлюється під час збірки.
 - `shorts-nonpromo/` — non-promo Shorts з такою самою верхньою структурою:
-  `configs/`, `scripts/` (`scripts-UA.md` і `metadata.md` — 100 сценаріїв і
-  метаданих; повні відео й конфіги наразі для `01–05` у
-  `projects/short-01/`…`projects/short-05/`), `README.md`, `TEMPLATE.md`,
-  `build_nonpromo.py`. Прев'ю non-promo не генеруються (ні в `projects/`, ні
+  `configs/` (01–200), `scripts/` (`scripts-UA.md` — 200 сценаріїв, `metadata.md` —
+  метадані для 01–100), `projects/short-01/`…`projects/short-07/` (готові відео
+  01–07; `short-06-agent` — збережена чужа версія 06), `README.md`, `TEMPLATE.md`,
+  `build_nonpromo.py`. Повний цикл створення ролика агентом — у
+  `shorts-nonpromo/AGENT_TZ.md` (єдина інструкція: сценарій → конфіг → озвучка →
+  збірка → перевірки → коміт). Прев'ю non-promo не генеруються (ні в `projects/`, ні
   `_result/shorts-nonpromo/*-preview.png`). Актуальна копія метаданих лежить у
   `_result/shorts-nonpromo/_metadata.md` і оновлюється під час збірки. Верхня смуга
   прогресу в non-promo анімована: активний сегмент заповнюється зліва направо за
