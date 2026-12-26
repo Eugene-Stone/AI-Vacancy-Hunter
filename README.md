@@ -17,7 +17,7 @@
 [Сайт проєкту](https://aivacancyhunter.com/) ·
 [Telegram-канал](https://t.me/avh_jobs) ·
 [Демо (MP4)](docs/media/demo.mp4) ·
-<a href="https://youtu.be/xMRw75-QXEI" target="_blank" rel="noopener noreferrer">Відео на YouTube</a>
+<a href="https://youtu.be/ZanCYVU03IA" target="_blank" rel="noopener noreferrer">Відео на YouTube</a>
 
 ![Демо AI Vacancy Hunter](docs/media/demo.gif)
 
